@@ -6,7 +6,9 @@
 
 Turn subjects, exam dates, confidence levels, weak topics, and available study hours into a clear, prioritized revision plan.
 
-[Getting Started](#getting-started) · [Demo](#demo) · [How It Works](#how-it-works) · [Documentation](#documentation)
+**Live:** https://study-sprint-plum.vercel.app/
+
+[Live App](https://study-sprint-plum.vercel.app/) · [Getting Started](#getting-started) · [Demo](#demo) · [How It Works](#how-it-works) · [Documentation](#documentation)
 
 </div>
 
@@ -102,11 +104,22 @@ npm start
 
 ---
 
+## Live Deployment
+
+StudySprint is deployed and live on Vercel:
+
+**https://study-sprint-plum.vercel.app/**
+
+No setup required — open the link to start using the app immediately.
+
+---
+
 ## Demo
 
 StudySprint ships with sample data so you can see a complete plan without entering anything.
 
-- Open [http://localhost:3000/planner?demo=1](http://localhost:3000/planner?demo=1), or
+- Online: open [https://study-sprint-plum.vercel.app/planner?demo=1](https://study-sprint-plum.vercel.app/planner?demo=1), or
+- Locally: open [http://localhost:3000/planner?demo=1](http://localhost:3000/planner?demo=1), or
 - Click **Try the demo plan** on the landing page.
 
 Four sample subjects will load automatically — click **Generate study plan** to view the dashboard.
