@@ -1,0 +1,36 @@
+{
+  "config": {
+    "dailyHours": 4,
+    "startDate": ""
+  },
+  "subjects": [
+    {
+      "id": "subj-1",
+      "name": "Calculus II",
+      "examDate": "2026-07-20",
+      "confidence": 2,
+      "weakTopics": ["Taylor Series", "Integration by Parts", "Polar Coordinates"]
+    },
+    {
+      "id": "subj-2",
+      "name": "Organic Chemistry",
+      "examDate": "2026-07-17",
+      "confidence": 1,
+      "weakTopics": ["Reaction Mechanisms", "Stereochemistry", "NMR Spectroscopy", "Substitution Reactions"]
+    },
+    {
+      "id": "subj-3",
+      "name": "Microeconomics",
+      "examDate": "2026-07-25",
+      "confidence": 4,
+      "weakTopics": ["Elasticity", "Game Theory"]
+    },
+    {
+      "id": "subj-4",
+      "name": "Data Structures",
+      "examDate": "2026-07-22",
+      "confidence": 3,
+      "weakTopics": ["Graph Algorithms", "Dynamic Programming", "Red-Black Trees"]
+    }
+  ]
+}
